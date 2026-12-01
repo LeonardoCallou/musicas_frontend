@@ -1,5 +1,4 @@
-const urlBackend = "http://localhost:3000"
-
+const urlBackend = "https://musicasbackend-42tb.vercel.app"
 const listaMusicas = document.getElementById("listaMusicas")
 
 async function buscarMusicas() {

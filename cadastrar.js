@@ -1,5 +1,4 @@
-const urlBackend = "http://localhost:3000"
-
+const urlBackend = "https://musicasbackend-42tb.vercel.app"
 const inputTitulo = document.getElementById("titulo")
 const inputArtista = document.getElementById("artista")
 const inputGenero = document.getElementById("genero")
